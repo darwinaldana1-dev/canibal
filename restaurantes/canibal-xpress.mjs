@@ -126,7 +126,7 @@ export const config = {
       // Dias sueltos cerrados, para festivos o cierres puntuales (AAAA-MM-DD)
       cerradoEn: [],
       // Dias sueltos abiertos fuera del horario normal, con sus franjas
-      abiertoEn: { '2026-12-08': [['18:00', '23:30']] }, // martes 8 dic: abierto solo hoy
+      abiertoEn: { '2026-12-15': [['18:00', '23:30']] }, // martes 15 dic: abierto solo ese dia
       lat: 0, // REVISAR: coordenadas para el mapa
       lng: 0,
       mapsUrl: '', // REVISAR: enlace de Google Maps del local
